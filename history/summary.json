@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
     "time": 118,
-    "timeDay": 64,
+    "timeDay": 81,
     "timeWeek": 77,
-    "timeMonth": 101,
+    "timeMonth": 100,
     "timeYear": 118,
     "dailyMinutesDown": {
       "2026-06-01": 99
@@ -31,9 +31,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
     "time": 107,
-    "timeDay": 46,
-    "timeWeek": 91,
-    "timeMonth": 115,
+    "timeDay": 82,
+    "timeWeek": 90,
+    "timeMonth": 114,
     "timeYear": 107,
     "dailyMinutesDown": {
       "2026-06-01": 98
@@ -50,11 +50,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
-    "time": 195,
-    "timeDay": 47,
-    "timeWeek": 90,
-    "timeMonth": 113,
-    "timeYear": 195,
+    "time": 194,
+    "timeDay": 82,
+    "timeWeek": 80,
+    "timeMonth": 112,
+    "timeYear": 194,
     "dailyMinutesDown": {
       "2026-06-01": 98
     }
@@ -70,11 +70,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 422,
-    "timeDay": 373,
-    "timeWeek": 302,
-    "timeMonth": 358,
-    "timeYear": 422,
+    "time": 421,
+    "timeDay": 319,
+    "timeWeek": 297,
+    "timeMonth": 359,
+    "timeYear": 421,
     "dailyMinutesDown": {}
   },
   {
@@ -88,11 +88,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.93%",
-    "time": 455,
-    "timeDay": 252,
-    "timeWeek": 192,
-    "timeMonth": 218,
-    "timeYear": 455,
+    "time": 453,
+    "timeDay": 126,
+    "timeWeek": 195,
+    "timeMonth": 217,
+    "timeYear": 453,
     "dailyMinutesDown": {
       "2026-05-21": 45,
       "2026-07-25": 56,
@@ -112,8 +112,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
     "time": 240,
-    "timeDay": 72,
-    "timeWeek": 143,
+    "timeDay": 154,
+    "timeWeek": 151,
     "timeMonth": 253,
     "timeYear": 240,
     "dailyMinutesDown": {
@@ -132,9 +132,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 103,
-    "timeDay": 54,
-    "timeWeek": 82,
-    "timeMonth": 117,
+    "timeDay": 150,
+    "timeWeek": 88,
+    "timeMonth": 119,
     "timeYear": 103,
     "dailyMinutesDown": {}
   }
